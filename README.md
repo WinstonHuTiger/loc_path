@@ -318,7 +318,7 @@ Apache License 2.0. See [LICENSE](LICENSE). Third-party attributions are listed 
 ```bibtex
 @misc{hu2026locpathlearningcompresspathology,
       title={LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models},
-      author={Qingqiao Hu and Weimin Lyu and Meilong Xu and Kehan Qi and Xiaoling Hu and Saumya Gupta and Jiawei Zhou and Chao Chen},
+      author={Qingqiao Hu and Weimin Lyu and Meilong Xu and Xiaoling Hu and Kehan Qi and Saumya Gupta and Jiawei Zhou and Chao Chen},
       year={2026},
       eprint={2512.05391},
       archivePrefix={arXiv},
